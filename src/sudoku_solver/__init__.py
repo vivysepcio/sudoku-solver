@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from sudoku-solver!")
+from .solver import Sudoku
+
+__all__ = ["Sudoku"]
